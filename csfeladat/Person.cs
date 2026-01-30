@@ -10,6 +10,8 @@ namespace csfeladat
     {
         public int id { get; set; }
         public string nevek { get; set; }
+        public string email { get; set; }
+        public string number { get; set; }
     }
 
 }

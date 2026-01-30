@@ -13,7 +13,7 @@ namespace csfeladat
     public partial class Form1 : Form
     {
         HttpClient client = new HttpClient();
-        string baseUrl = "https://retoolapi.dev/4p33qH/data";
+        string baseUrl = "https://retoolapi.dev/QPKNFM/data";
 
         public Form1()
         {

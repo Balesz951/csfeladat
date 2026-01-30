@@ -80,7 +80,7 @@
             this.dataGridView1.Location = new System.Drawing.Point(315, 138);
             this.dataGridView1.Name = "dataGridView1";
             this.dataGridView1.ReadOnly = true;
-            this.dataGridView1.Size = new System.Drawing.Size(251, 300);
+            this.dataGridView1.Size = new System.Drawing.Size(437, 300);
             this.dataGridView1.TabIndex = 4;
             // 
             // txtNev
